@@ -1,0 +1,80 @@
+# AdventureWorks Power BI Project - Data Preparation
+
+## Objective
+Use the AdventureWorks dataset to develop practical skills in Power BI, focusing on data modelling, semantic models, and DAX rather than simply building visualisations.
+
+## Data Import Review
+- Examined all available tables in the workbook.
+- Identified that both the standard tables and *_data tables contained identical data.
+- Chose to retain only the following tables:
+  - Customer
+  - Date
+  - Product
+  - Reseller
+  - Sales
+  - SalesOrder
+  - SalesTerritory
+- Excluded all duplicate *_data tables from the import.
+
+## Power Query Validation
+
+### Data Types
+Reviewed every table and verified that:
+- Numeric identifiers were assigned appropriate numeric types.
+- Date fields were assigned Date data types.
+- Text fields were assigned Text data types.
+- Measure fields used appropriate numeric formats.
+
+No data type corrections were required.
+
+### Text Cleaning
+Applied Trim transformations to text columns where appropriate to remove any potential leading or trailing whitespace.
+
+### Data Profiling
+Used:
+- Column Quality
+- Column Distribution
+- Column Profile
+
+to inspect data quality across all imported tables.
+
+### Duplicate Review
+Checked key columns for duplicate values.
+
+Result:
+- No duplicate key values identified.
+- Dimension table keys appeared unique.
+
+### Null and Error Review
+Checked all imported tables for:
+- Null values
+- Empty values
+- Errors
+
+Result:
+- No null values found.
+- No empty values found.
+- No errors detected.
+
+## Findings
+The AdventureWorks dataset was found to be clean and model-ready with no significant data quality issues requiring remediation.
+
+## Outcome
+Completed the Power Query validation stage.
+
+Prepared to move on to:
+1. Data modelling
+2. Relationship creation
+3. Star schema analysis
+4. Semantic model design
+5. DAX measure development
+6. Report and dashboard creation
+
+## Key Learning
+Power Query was used to validate and understand the data rather than perform extensive cleansing. The primary learning focus for this project will be semantic modelling and DAX rather than data preparation.
+
+
+
+
+
+

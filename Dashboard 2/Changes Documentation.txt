@@ -1,80 +1,339 @@
-# AdventureWorks Power BI Project - Data Preparation
+# AdventureWorks Power BI Portfolio Project - Progress Summary
 
-## Objective
-Use the AdventureWorks dataset to develop practical skills in Power BI, focusing on data modelling, semantic models, and DAX rather than simply building visualisations.
+## Project Objective
 
-## Data Import Review
-- Examined all available tables in the workbook.
-- Identified that both the standard tables and *_data tables contained identical data.
-- Chose to retain only the following tables:
-  - Customer
-  - Date
-  - Product
-  - Reseller
-  - Sales
-  - SalesOrder
-  - SalesTerritory
-- Excluded all duplicate *_data tables from the import.
+This project was undertaken to develop practical Power BI skills with a primary focus on:
+
+- Data modelling
+- Semantic model design
+- DAX measure development
+- Business-oriented dashboard creation
+
+The objective was not simply to build visualisations, but to understand how data flows from raw tables through a semantic model into meaningful business insights.
+
+---
+
+# Phase 1: Data Preparation & Validation
+
+## Dataset Review
+
+The AdventureWorks dataset was imported and reviewed.
+
+Several duplicate tables ending in `_data` were identified. These tables contained identical information to the standard tables and were excluded from the model.
+
+The final imported tables were:
+
+- Customer
+- Date
+- Product
+- Reseller
+- Sales
+- SalesOrder
+- SalesTerritory
+
+---
 
 ## Power Query Validation
 
 ### Data Types
-Reviewed every table and verified that:
-- Numeric identifiers were assigned appropriate numeric types.
-- Date fields were assigned Date data types.
-- Text fields were assigned Text data types.
-- Measure fields used appropriate numeric formats.
 
-No data type corrections were required.
+All imported tables were reviewed and validated.
 
-### Text Cleaning
-Applied Trim transformations to text columns where appropriate to remove any potential leading or trailing whitespace.
+Checks performed:
+
+- Numeric identifiers confirmed as numeric data types
+- Date columns confirmed as Date data types
+- Text columns confirmed as Text data types
+- Measure fields assigned appropriate numeric types
+
+No corrections were required.
+
+### Data Cleaning
+
+Basic cleaning validation was completed.
+
+Checks included:
+
+- Trimming text fields
+- Reviewing consistency of imported fields
+
+No significant cleaning requirements were identified.
 
 ### Data Profiling
-Used:
+
+Power Query Data Profiling tools were used:
+
 - Column Quality
 - Column Distribution
 - Column Profile
 
-to inspect data quality across all imported tables.
+Results indicated a clean dataset suitable for analysis.
 
 ### Duplicate Review
-Checked key columns for duplicate values.
 
-Result:
-- No duplicate key values identified.
-- Dimension table keys appeared unique.
+Key columns in dimension tables were assessed for uniqueness.
 
-### Null and Error Review
-Checked all imported tables for:
+Findings:
+
+- No duplicate keys identified
+- Dimension tables contained unique identifiers suitable for relationships
+
+### Null & Error Review
+
+All imported tables were reviewed for:
+
 - Null values
-- Empty values
+- Blank values
 - Errors
 
-Result:
-- No null values found.
-- No empty values found.
-- No errors detected.
+Findings:
 
-## Findings
-The AdventureWorks dataset was found to be clean and model-ready with no significant data quality issues requiring remediation.
+- No null values detected
+- No blank values detected
+- No errors detected
+
+---
 
 ## Outcome
-Completed the Power Query validation stage.
 
-Prepared to move on to:
-1. Data modelling
-2. Relationship creation
-3. Star schema analysis
-4. Semantic model design
-5. DAX measure development
-6. Report and dashboard creation
+The AdventureWorks dataset was determined to be clean and model-ready.
 
-## Key Learning
-Power Query was used to validate and understand the data rather than perform extensive cleansing. The primary learning focus for this project will be semantic modelling and DAX rather than data preparation.
+Power Query was used primarily as a validation and understanding tool rather than for extensive transformation work.
 
+---
 
+# Phase 2: Data Modelling
 
+## Relationship Creation
 
+A star schema model was implemented.
 
+### Fact Table
 
+- Sales
+
+### Dimension Tables
+
+- Customer
+- Product
+- Date
+- Reseller
+- SalesTerritory
+
+Relationships were reviewed and validated to ensure correct filter propagation throughout the model.
+
+---
+
+## Semantic Model Development
+
+The project introduced key semantic modelling concepts:
+
+- Fact tables
+- Dimension tables
+- Relationships
+- Filter context
+- Measures
+- Business logic layer
+
+Key learning:
+
+A semantic model is more than relationships. It is the business-facing representation of the data consisting of tables, relationships, measures, calculations, and metadata used to answer business questions.
+
+---
+
+# Phase 3: DAX Development
+
+A dedicated KPI measure table was created to improve model organisation and follow Power BI best practices.
+
+Measures developed include:
+
+## Financial Measures
+
+- Revenue
+- Total Cost
+- Total Profit
+- Profit Margin %
+
+## Customer Measures
+
+- Total Customers
+- Revenue per Customer
+- Profit per Customer
+
+## Order Measures
+
+- Total Orders
+- Average Order Value
+- Profit per Order
+- Orders per Customer
+
+## Product Measures
+
+- Total Units Sold
+- Average Selling Price
+- Average Discount %
+
+## Ranking Measures
+
+- Product Rank
+
+These measures were formatted appropriately:
+
+- Currency measures formatted as USD
+- Percentage measures formatted as percentages
+- Count measures formatted as whole numbers
+
+---
+
+# Phase 4: Executive Dashboard Development
+
+An Executive Summary dashboard page was designed.
+
+## Dashboard Features
+
+### KPI Cards
+
+- Revenue
+- Total Profit
+- Profit Margin %
+- Total Customers
+- Total Orders
+- Average Order Value
+- Total Units Sold
+
+### Trend Analysis
+
+- Revenue trend over time
+- Profit trend over time
+
+### Product Analysis
+
+- Revenue by Product
+
+### Category Analysis
+
+- Revenue by Category
+
+### Geographic Analysis
+
+- Revenue by Country using a map visual
+
+### Interactive Filtering
+
+Slicers added for:
+
+- Fiscal Year
+- Country
+- Category
+
+A reset button was created using bookmarks to restore the dashboard to a global default view.
+
+---
+
+# Dashboard Design Improvements
+
+Work completed:
+
+- Custom AdventureWorks logo added
+- Consistent colour palette created
+- KPI formatting refined
+- Currency formatting applied
+- Percentage formatting applied
+- Layout aligned and standardised
+- Sidebar navigation and filter area designed
+- Dashboard styling refined for portfolio presentation
+
+---
+
+# Key Learning Outcomes So Far
+
+This project has provided experience with:
+
+- Power Query validation
+- Data quality assessment
+- Star schema modelling
+- Semantic model design
+- DAX measures
+- Ranking functions using RANKX
+- Filter context
+- KPI development
+- Executive dashboard design
+- Report interactivity through slicers and bookmarks
+
+---
+
+# Current Status
+
+## Completed
+
+✅ Data preparation and validation
+
+✅ Relationship creation
+
+✅ Star schema design
+
+✅ Semantic model development
+
+✅ KPI measure creation
+
+✅ Executive Summary dashboard (Page 1)
+
+✅ Interactive filters and bookmarks
+
+✅ Dashboard branding and formatting
+
+---
+
+# Next Planned Work
+
+## Page 2 - Product Analysis
+
+Planned visuals:
+
+- Revenue by Category
+- Profit by Category
+- Profit Margin % by Category
+- Top 10 Products by Revenue
+- Top 10 Products by Profit
+- Average Discount % by Category
+- Revenue vs Profit Margin scatter plot
+
+Business questions:
+
+- Which products generate the most revenue?
+- Which products generate the most profit?
+- Are high-revenue products also high-margin products?
+- Which categories perform best?
+- What impact do discounts have on profitability?
+
+---
+
+## Page 3 - Customer & Geography Analysis
+
+Planned visuals:
+
+- Revenue by Country
+- Profit by Country
+- Customers by Country
+- Revenue per Customer
+- Orders per Customer
+- Customer trends over time
+
+Business questions:
+
+- Where are sales strongest?
+- Which countries generate the most profit?
+- Which customer groups are most valuable?
+- How does customer behaviour vary by region?
+
+---
+
+# Portfolio Deliverable
+
+Final planned report structure:
+
+1. Executive Summary
+2. Product Analysis
+3. Customer & Geography Analysis
+
+The objective is to demonstrate the complete Power BI workflow from data validation and modelling through to semantic modelling, DAX development, and business-focused reporting.
